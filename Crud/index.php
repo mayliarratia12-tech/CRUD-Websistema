@@ -102,6 +102,7 @@ if (isset($_REQUEST["act"]) && $_REQUEST["act"] == "del" && $id != "") {
 <!DOCTYPE html>
     <html>
         <head>
+            <link rel="stylesheet" href="Style.css">
             <meta charset="UTF-8">
             <title>Agenda de contatos</title>
         </head>
@@ -111,7 +112,7 @@ if (isset($_REQUEST["act"]) && $_REQUEST["act"] == "del" && $id != "") {
 
 
             <form action="?act=save" method="POST" name="form1" >
-                <h1>Agenda de contatos - Mayli</h1>
+                <h1>Agenda de contatos</h1>
                 <hr>
                 <input type="hidden" name="id" <?php
                  

@@ -1,0 +1,57 @@
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: rgb(107, 12, 49);
+    font-size: 35px;
+}
+
+body{
+    background-color: rgb(250, 208, 224);
+
+}
+
+table{
+    color: rgb(0, 0, 0);
+    border-style: solid;
+    border-color: rgb(128, 7, 47);
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(230, 146, 181);
+
+}
+
+input[type="submit"],
+input[type="reset"] {
+    border-radius: 5px;
+    border: none;
+    flex: 1;
+    padding: 5px;
+    font-size: 14px;
+    font-weight: lighter;
+    cursor: pointer;
+    margin-left: 5px;
+    margin-right: 5px;
+    color: #790038;
+    background-color: #ecb5d3;
+    border: 1px solid rgb(100, 5, 49);
+}
+
+th{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+td{
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+input[type="text"] {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    border: 2px solid #790038;
+    border-radius: 5px;
+    background-color: #ec9bad;
+
+
+}
